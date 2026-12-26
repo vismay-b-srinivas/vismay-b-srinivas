@@ -1,13 +1,10 @@
-<div align="center">
-<img src="./header.svg" width="100%" alt="Vismay B Srinivas — Student at BMSCE" />
-</div>
-
-<br />
-
-<div align="center">
-<img src="./divider.svg" width="100%" alt="" />
-</div>
-
-<p align="center">
-<a href="mailto:vismay2277@gmail.com"><code>EMAIL</code></a>
-</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Royal emerald and gold architectural divider">
+  <line x1="0" y1="12" x2="432" y2="12" stroke="#144d39" stroke-width="1" />
+  <line x1="468" y1="12" x2="900" y2="12" stroke="#144d39" stroke-width="1" />
+  <line x1="0.5" y1="7" x2="0.5" y2="17" stroke="#c9a84c" stroke-width="1" />
+  <line x1="899.5" y1="7" x2="899.5" y2="17" stroke="#c9a84c" stroke-width="1" />
+  <circle cx="436" cy="12" r="1.4" fill="#10b981" />
+  <circle cx="464" cy="12" r="1.4" fill="#10b981" />
+  <polygon points="450,6.5 455.5,12 450,17.5 444.5,12" fill="none" stroke="#c9a84c" stroke-width="1.2" />
+  <polygon points="450,9.2 452.8,12 450,14.8 447.2,12" fill="#10b981" />
+</svg>
